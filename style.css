@@ -1,7 +1,7 @@
 /* ── Modo claro (padrão) ── */
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f5f5f5;
+  font-family: Arial, Georgia, 'Times New Roman', Times, serif;
+  background-color: #c1b2b2;
   color: #222222;
   max-width: 680px;
   margin: 0 auto;
@@ -10,7 +10,7 @@ body {
 
 /* ── Modo escuro (ativado pelo JS) ── */
 body.escuro {
-  background-color: #1a1a2e;
+  background-color: #382248;
   color: #e0e0e0;
 }
 
@@ -88,7 +88,7 @@ article img {
 footer {
   text-align: center;
   padding-top: 20px;
-  border-top: 1px solid #dddddd;
+  border-top: 2px solid #dddddd;
   color: #999999;
   font-size: 14px;
 }
