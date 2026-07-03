@@ -1,6 +1,6 @@
 /* ── Modo claro (padrão) ── */
 body {
-  font-family: Arial, Georgia, 'Times New Roman', Times, serif;
+  font-family: Arial, Georgia, Verdana, Geneva, Tahoma, sans-serif;
   background-color: #c1b2b2;
   color: #222222;
   max-width: 680px;
@@ -40,8 +40,8 @@ body.escuro header p {
 button {
   margin-top: 14px;
   padding: 8px 18px;
-  background-color: #0d9488;
-  color: #ffffff;
+  background-color: #0b8090;
+  color: #dddbdb;
   border: none;
   border-radius: 6px;
   cursor: pointer;
